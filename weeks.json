@@ -1469,5 +1469,571 @@
     }
    ]
   }
+ },
+ {
+  "id": "t1b-w3",
+  "title": "Term 1B · Week 3",
+  "order": 9,
+  "pattern": {
+   "title": "Words ending in -tion",
+   "tip": "The ending -tion sounds like “shun”. It is the most common “shun” spelling, often after a root that ends in t (invent → invention, act → action). Tap a word to hear it."
+  },
+  "words": [
+   "invention",
+   "injection",
+   "action",
+   "question",
+   "mention",
+   "attraction",
+   "translation",
+   "devotion",
+   "position",
+   "solution"
+  ],
+  "sentences": {
+   "invention": "The telephone was a brilliant invention.",
+   "injection": "The nurse gave me an injection in my arm.",
+   "action": "The film was full of action and adventure.",
+   "question": "Please put your hand up if you have a question.",
+   "mention": "Did I mention that we are going to the beach?",
+   "attraction": "The castle is the town's main attraction.",
+   "translation": "She read the English translation of the French poem.",
+   "devotion": "The dog showed great devotion to its owner.",
+   "position": "Stand in your position on the football pitch.",
+   "solution": "We finally found a solution to the puzzle."
+  },
+  "reading": {
+   "title": "Harvest",
+   "passages": []
+  },
+  "sheetMap": {
+   "R": {
+    "text": [
+     2,
+     3
+    ],
+    "questions": [
+     4,
+     5
+    ]
+   },
+   "M": {
+    "tt": [
+     1
+    ],
+    "sums": [],
+    "problems": [
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  "quiz": [
+   {
+    "q": "1. Which festival marks the end of harvesting? Tick one.",
+    "a": [
+     "Harvest Festival",
+     "Lammas",
+     "St Michael’s Mass",
+     "Harvest Supper"
+    ]
+   },
+   {
+    "q": "2. Match the word to its synonym: abundant",
+    "a": [
+     "plentiful",
+     "unwary",
+     "splendid",
+     "end"
+    ]
+   },
+   {
+    "q": "2. Match the word to its synonym: grand",
+    "a": [
+     "splendid",
+     "unwary",
+     "plentiful",
+     "end"
+    ]
+   },
+   {
+    "q": "2. Match the word to its synonym: conclusion",
+    "a": [
+     "end",
+     "unwary",
+     "plentiful",
+     "splendid"
+    ]
+   },
+   {
+    "q": "2. Match the word to its synonym: unsuspecting",
+    "a": [
+     "unwary",
+     "plentiful",
+     "splendid",
+     "end"
+    ]
+   },
+   {
+    "q": "3. Look at the section When Is Harvest? Find and copy a phrase which shows that the last of the crop was valuable to the people.",
+    "a": [
+     "their treasured load",
+     "the end of the harvest season",
+     "the Sunday closest to the Harvest Moon",
+     "at the end of August"
+    ]
+   },
+   {
+    "q": "5. Fill in the missing word: Harvest season in the United Kingdom usually begins at the end of ______",
+    "a": [
+     "August",
+     "July",
+     "September",
+     "October"
+    ]
+   },
+   {
+    "q": "5. Fill in the missing word: … or the start of ______.",
+    "a": [
+     "September",
+     "August",
+     "October",
+     "November"
+    ]
+   },
+   {
+    "q": "Bonus: What does the Old English word ‘hærfest’ mean?",
+    "a": [
+     "autumn",
+     "bread",
+     "harvest moon",
+     "village"
+    ]
+   },
+   {
+    "q": "Bonus: On which date is Michaelmas every year?",
+    "a": [
+     "29th September",
+     "1st August",
+     "21st September",
+     "31st October"
+    ]
+   },
+   {
+    "q": "Bonus: What were corn ‘dolls’ made from?",
+    "a": [
+     "the last of the crop",
+     "clay from the fields",
+     "old sacks",
+     "apple wood"
+    ]
+   }
+  ],
+  "open": [
+   {
+    "q": "4. Why was an abundant harvest something for everyone to celebrate?",
+    "starters": "An abundant harvest was something to celebrate because…",
+    "model": "An abundant harvest was something for everyone to celebrate because people were thankful to know that they had enough food for the approaching winter months."
+   },
+   {
+    "q": "6. Look at the following sentence. What does it imply about the harvest season? “Today, the Harvest Festival tends to be less prominent and it is mostly schools and churches that celebrate the occasion.”",
+    "starters": "This sentence implies that… In the past… but now…",
+    "model": "It implies that the harvest season is not as important to people as it used to be. Long ago whole villages celebrated it with suppers, singing and dancing, but now most people do not celebrate it at all — only schools and churches do."
+   },
+   {
+    "q": "7. If this text was to be rewritten in the future, how might it change?",
+    "starters": "In the future, the text might… because…",
+    "model": "In the future the text might say that even fewer people celebrate harvest, or that the Harvest Festival has disappeared completely. It might also describe new ways of harvesting with machines and robots, or new traditions that schools have invented. The dates and the traditions sections would need to be updated."
+   },
+   {
+    "q": "8. Summarise what harvest is in 25 words or fewer.",
+    "starters": "Harvest is the time of year when…",
+    "model": "Harvest is the time of year, at the end of summer, when crops are collected and people give thanks and celebrate having food for winter."
+   }
+  ],
+  "maths": {
+   "title": "Maths Group 8 · Term 1B Week 3",
+   "unit": "Multiplication and Division",
+   "intro": "On Friday there is a mixed times-tables test — practise the 30 questions. The problem-solving sheet (questions 1–7) is due on Friday 20 November. Questions 3 and 7 are easiest to do with the pencil directly on the sheet page above (press “Write on this page”).",
+   "timesTables": [
+    {
+     "q": "11 × 7",
+     "a": 77
+    },
+    {
+     "q": "72 ÷ 8",
+     "a": 9
+    },
+    {
+     "q": "☐ × 9 = 81",
+     "a": 9
+    },
+    {
+     "q": "6 × 8",
+     "a": 48
+    },
+    {
+     "q": "120 ÷ 10",
+     "a": 12
+    },
+    {
+     "q": "12 × ☐ = 60",
+     "a": 5
+    },
+    {
+     "q": "3 × 7",
+     "a": 21
+    },
+    {
+     "q": "132 ÷ 12",
+     "a": 11
+    },
+    {
+     "q": "☐ ÷ 5 = 9",
+     "a": 45
+    },
+    {
+     "q": "9 × 4",
+     "a": 36
+    },
+    {
+     "q": "88 ÷ 8",
+     "a": 11
+    },
+    {
+     "q": "☐ × 11 = 99",
+     "a": 9
+    },
+    {
+     "q": "1 × 12",
+     "a": 12
+    },
+    {
+     "q": "108 ÷ 12",
+     "a": 9
+    },
+    {
+     "q": "8 × ☐ = 96",
+     "a": 12
+    },
+    {
+     "q": "7 × 7",
+     "a": 49
+    },
+    {
+     "q": "66 ÷ 11",
+     "a": 6
+    },
+    {
+     "q": "☐ ÷ 3 = 8",
+     "a": 24
+    },
+    {
+     "q": "5 × 12",
+     "a": 60
+    },
+    {
+     "q": "84 ÷ 7",
+     "a": 12
+    },
+    {
+     "q": "10 × 6",
+     "a": 60
+    },
+    {
+     "q": "12 × 9",
+     "a": 108
+    },
+    {
+     "q": "☐ × 4 = 28",
+     "a": 7
+    },
+    {
+     "q": "99 ÷ 9",
+     "a": 11
+    },
+    {
+     "q": "2 × 11",
+     "a": 22
+    },
+    {
+     "q": "80 ÷ 10",
+     "a": 8
+    },
+    {
+     "q": "9 × ☐ = 108",
+     "a": 12
+    },
+    {
+     "q": "42 ÷ 6",
+     "a": 7
+    },
+    {
+     "q": "☐ × 7 = 35",
+     "a": 5
+    },
+    {
+     "q": "96 ÷ 8",
+     "a": 12
+    }
+   ],
+   "sums": [],
+   "problems": [
+    {
+     "title": "1. Complete the number lines.",
+     "pic": "📏",
+     "text": "Each number line counts in threes. Type the numbers that go in the empty boxes, from left to right.",
+     "parts": [
+      {
+       "q": "a) 0, 3, 6, 9, ☐, ☐, ☐ — first box",
+       "type": "number",
+       "answer": 12
+      },
+      {
+       "q": "a) second box",
+       "type": "number",
+       "answer": 15
+      },
+      {
+       "q": "a) third box",
+       "type": "number",
+       "answer": 18
+      },
+      {
+       "q": "b) 24, 27, 30, ☐, ☐, 39, ☐, ☐ — first box",
+       "type": "number",
+       "answer": 33
+      },
+      {
+       "q": "b) second box",
+       "type": "number",
+       "answer": 36
+      },
+      {
+       "q": "b) third box (after 39)",
+       "type": "number",
+       "answer": 42
+      },
+      {
+       "q": "b) fourth box",
+       "type": "number",
+       "answer": 45
+      },
+      {
+       "q": "c) ☐, 6, ☐, ☐, 15, ☐, 21, 24 — first box (before 6)",
+       "type": "number",
+       "answer": 3
+      },
+      {
+       "q": "c) second box",
+       "type": "number",
+       "answer": 9
+      },
+      {
+       "q": "c) third box",
+       "type": "number",
+       "answer": 12
+      },
+      {
+       "q": "c) fourth box (after 15)",
+       "type": "number",
+       "answer": 18
+      },
+      {
+       "q": "d) ☐, 63, ☐, 69, ☐, ☐, 78, 81 — first box (before 63)",
+       "type": "number",
+       "answer": 60
+      },
+      {
+       "q": "d) second box",
+       "type": "number",
+       "answer": 66
+      },
+      {
+       "q": "d) third box (after 69)",
+       "type": "number",
+       "answer": 72
+      },
+      {
+       "q": "d) fourth box",
+       "type": "number",
+       "answer": 75
+      }
+     ]
+    },
+    {
+     "title": "2. Complete the calculations.",
+     "pic": "✖️",
+     "text": "Multiplication and division facts for 3, 6 and 9.",
+     "parts": [
+      {
+       "q": "a) 9 × 3 =",
+       "type": "number",
+       "answer": 27
+      },
+      {
+       "q": "b) 3 × 7 =",
+       "type": "number",
+       "answer": 21
+      },
+      {
+       "q": "c) 6 × 7 =",
+       "type": "number",
+       "answer": 42
+      },
+      {
+       "q": "d) 9 × ☐ = 36",
+       "type": "number",
+       "answer": 4
+      },
+      {
+       "q": "e) 6 × ☐ = 36",
+       "type": "number",
+       "answer": 6
+      },
+      {
+       "q": "f) 72 ÷ 9 =",
+       "type": "number",
+       "answer": 8
+      },
+      {
+       "q": "g) 48 ÷ 6 =",
+       "type": "number",
+       "answer": 8
+      },
+      {
+       "q": "h) 24 ÷ ☐ = 3",
+       "type": "number",
+       "answer": 8
+      }
+     ]
+    },
+    {
+     "title": "3. Here is a hundred square.",
+     "pic": "💯",
+     "text": "On the sheet page above, press “Write on this page”, then: a) circle the multiples of 3, b) shade the multiples of 6, c) underline the multiples of 9. Then answer below.",
+     "parts": [
+      {
+       "q": "What do you notice?",
+       "type": "text",
+       "model": "Every multiple of 6 and every multiple of 9 is also a multiple of 3. The multiples of 6 are every second multiple of 3, and the multiples of 9 are every third multiple of 3. Some numbers (18, 36, 54, 72, 90) are multiples of 3, 6 and 9 at the same time. The multiples of 3 make diagonal patterns on the hundred square."
+      }
+     ]
+    },
+    {
+     "title": "4. Complete the number sentences to describe the array.",
+     "pic": "🔴",
+     "text": "The array has 6 rows of 9 counters. Type each number sentence like this: 9 x 6 = 54",
+     "parts": [
+      {
+       "q": "☐ × 6 = ☐",
+       "type": "exact",
+       "answer": [
+        "9×6=54",
+        "9x6=54",
+        "9*6=54"
+       ],
+       "hint": "How many counters in a row? How many altogether?"
+      },
+      {
+       "q": "☐ × ☐ = ☐ (the other multiplication fact)",
+       "type": "exact",
+       "answer": [
+        "6×9=54",
+        "6x9=54",
+        "6*9=54",
+        "9×6=54",
+        "9x6=54",
+        "9*6=54"
+       ]
+      },
+      {
+       "q": "☐ ÷ 6 = ☐",
+       "type": "exact",
+       "answer": [
+        "54÷6=9",
+        "54:6=9",
+        "54/6=9"
+       ],
+       "hint": "Type ÷ as / if it is easier: 54/6=9"
+      },
+      {
+       "q": "☐ ÷ ☐ = ☐ (the other division fact)",
+       "type": "exact",
+       "answer": [
+        "54÷9=6",
+        "54:9=6",
+        "54/9=6",
+        "54÷6=9",
+        "54:6=9",
+        "54/6=9"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "5. A red ribbon is 6 cm long.",
+     "pic": "🎀",
+     "text": "A yellow ribbon is 7 times as long as the red ribbon.\nHow long is the yellow ribbon?",
+     "parts": [
+      {
+       "q": "The yellow ribbon is ☐ cm long.",
+       "type": "number",
+       "answer": 42,
+       "hint": "7 times 6."
+      }
+     ]
+    },
+    {
+     "title": "6. Eva is making groups of 9 on ten frames.",
+     "pic": "🟥",
+     "text": "There are 5 ten frames with 9 counters on each.\nHow can Eva work out how many counters she has altogether? (Compare methods with a partner.)",
+     "parts": [
+      {
+       "q": "Explain how Eva can work it out, and give the total.",
+       "type": "text",
+       "model": "There are 5 groups of 9, so Eva can multiply: 5 × 9 = 45. Another way: each ten frame has one empty space, so 5 full frames would be 50 counters; take away the 5 empty spaces: 50 − 5 = 45. She could also count in 9s: 9, 18, 27, 36, 45."
+      }
+     ]
+    },
+    {
+     "title": "7. Here is a number puzzle: ■ × ■ × ▲ = 81",
+     "pic": "🧩",
+     "text": "Find three different possible values for the square and the triangle. Type each pair as: square, triangle (for example 2, 20).",
+     "parts": [
+      {
+       "q": "First pair — square, triangle",
+       "type": "exact",
+       "answer": [
+        "1,81",
+        "3,9",
+        "9,1"
+       ],
+       "hint": "Square × square must divide into 81 exactly. Try 1, 3 and 9."
+      },
+      {
+       "q": "Second pair — a different one",
+       "type": "exact",
+       "answer": [
+        "1,81",
+        "3,9",
+        "9,1"
+       ]
+      },
+      {
+       "q": "Third pair — a different one again",
+       "type": "exact",
+       "answer": [
+        "1,81",
+        "3,9",
+        "9,1"
+       ]
+      }
+     ]
+    }
+   ]
+  }
  }
 ]

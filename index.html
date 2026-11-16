@@ -619,7 +619,7 @@ function renderWeek() {
     b.onclick = () => { if (!b.querySelector('span')) { const s = document.createElement('span'); s.textContent = d; b.appendChild(s); say(w + '. ' + d); } else b.querySelector('span').remove(); };
     gl.appendChild(b);
   });
-  quizStart(); renderThink(); renderMaths(); renderSheetR(); renderSheetM(); mountPhotos();
+  quizStart(); renderThink(); orderThink(); renderMaths(); renderSheetR(); renderSheetM(); mountPhotos();
 }
 function commonSuffix(words) {
   if (!words?.length) return '';
@@ -847,6 +847,13 @@ function makeInk(host, key, opts = {}) {
 const inks = {};
 
 // ===================== OPEN QUESTIONS =====================
+function orderThink() { // show multiple-choice and open questions interleaved in the sheet's order (by the number in front of each question); Bonus last
+  const mc = $('mcList'), th = $('thinkList'); if (!mc || !th) return;
+  const num = el => { const m = /^\s*(\d+)/.exec(el.querySelector('h3')?.textContent || ''); return m ? +m[1] : 999; };
+  const cards = [...mc.children, ...th.children].map((el, i) => ({ el, n: num(el), i }));
+  if (!cards.some((c, k) => k && c.n < cards[k - 1].n)) return;
+  cards.sort((a, b) => a.n - b.n || a.i - b.i).forEach(c => mc.appendChild(c.el));
+}
 function renderThink() {
   const list = $('thinkList'); list.innerHTML = '';
   try { $('childName').value = localStorage.getItem('spag-name') || ''; } catch (e) {}
@@ -1045,9 +1052,10 @@ function newDoc() {
 function buildSpagPdf(name) {
   const { doc, h, img, gap, paper } = newDoc(); const { r } = summary(); const phS = paperN('S:spelling'), phR = paperN('R:questions'), lbR = paperLabel('R:questions');
   const sheetQ = (W.quiz || []).map((q, i) => ({ q, i })).filter(x => !/^bonus:/i.test(x.q.q));
+  const lastQ = Math.max(0, ...[...(W.quiz || []), ...(W.open || [])].map(x => +((/^\s*(\d+)/.exec(x.q) || [0, 0])[1])));
   const qa = r.quizAnswers || {}; const answered = sheetQ.filter(x => qa[x.i]); const qok = answered.filter(x => qa[x.i].ok).length;
-  const lines = [`Spelling test (${W.words.length} words): ${r.spellBest != null ? r.spellBest + ' / ' + W.words.length : phS ? 'done on paper (photo attached)' : 'not taken yet'}${r.spellBest != null && phS ? ' + practice on paper (photo attached)' : ''}`, `Reading questions ${sheetQ.length ? '1–' + sheetQ.length : ''}: ${answered.length ? qok + ' / ' + sheetQ.length + ' correct' : 'not answered yet'}`];
-  if (phR) { const k = lines.findIndex(l => l.startsWith('Reading questions')); const inApp = answered.length || Object.keys(r.answers || {}).length || (W.open || []).some((t, i) => inks[W.id + '-' + i]?.hasInk()); lines[k] = inApp ? lines[k] + ` + done on paper (${lbR})` : `Reading questions ${sheetQ.length ? '1–' + sheetQ.length : ''}: done on paper (${lbR})`; }
+  const lines = [`Spelling test (${W.words.length} words): ${r.spellBest != null ? r.spellBest + ' / ' + W.words.length : phS ? 'done on paper (photo attached)' : 'not taken yet'}${r.spellBest != null && phS ? ' + practice on paper (photo attached)' : ''}`, `Reading questions ${lastQ ? '1–' + lastQ : ''}: ${answered.length ? qok + ' / ' + sheetQ.length + ' correct' : 'not answered yet'}`];
+  if (phR) { const k = lines.findIndex(l => l.startsWith('Reading questions')); const inApp = answered.length || Object.keys(r.answers || {}).length || (W.open || []).some((t, i) => inks[W.id + '-' + i]?.hasInk()); lines[k] = inApp ? lines[k] + ` + done on paper (${lbR})` : `Reading questions ${lastQ ? '1–' + lastQ : ''}: done on paper (${lbR})`; }
   h(`SPAG homework — ${W.title}`, 18, true); h(`${name ? name + ' · ' : ''}${new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}`, 11); gap(2);
   h('Results', 13, true); lines.forEach(l => h('• ' + l));
   if ((r.spellWrong || []).length) h('• Spelling words to practise: ' + r.spellWrong.join(', '));
