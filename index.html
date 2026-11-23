@@ -260,6 +260,7 @@
       <div class="card">
         <h2>📄 Reports</h2>
         <div class="feedback" id="recorded"></div>
+        <div class="row between"><span class="muted" id="storeLine" style="font-size:.9rem"></span><button class="ghost" id="freeSpace" style="padding:6px 12px;font-size:.9rem">🧹 Free up space (past weeks)</button></div>
         <div class="row">
           <input id="childName" placeholder="Name (optional, goes into the file name)" style="flex:1 1 220px;font:700 1rem var(--body);padding:10px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--fg)">
         </div>
@@ -421,7 +422,8 @@ const idb = {
   open: () => new Promise((res, rej) => { const q = indexedDB.open('spag-sheets', 1); q.onupgradeneeded = () => q.result.createObjectStore('sheets'); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); }),
   get: async k => { try { const d = await idb.open(); return await new Promise((res, rej) => { const r = d.transaction('sheets').objectStore('sheets').get(k); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }); } catch (e) { return null; } },
   set: async (k, v) => { try { const d = await idb.open(); await new Promise((res, rej) => { const t = d.transaction('sheets', 'readwrite'); t.objectStore('sheets').put(v, k); t.oncomplete = res; t.onerror = () => rej(t.error); }); return true; } catch (e) { return false; } },
-  del: async k => { try { const d = await idb.open(); await new Promise((res, rej) => { const t = d.transaction('sheets', 'readwrite'); t.objectStore('sheets').delete(k); t.oncomplete = res; t.onerror = () => rej(t.error); }); } catch (e) {} }
+  del: async k => { try { const d = await idb.open(); await new Promise((res, rej) => { const t = d.transaction('sheets', 'readwrite'); t.objectStore('sheets').delete(k); t.oncomplete = res; t.onerror = () => rej(t.error); }); } catch (e) {} },
+  keys: async () => { try { const d = await idb.open(); return await new Promise((res, rej) => { const r = d.transaction('sheets').objectStore('sheets').getAllKeys(); r.onsuccess = () => res(r.result || []); r.onerror = () => rej(r.error); }); } catch (e) { return []; } }
 };
 async function sheetPagesFromFiles(files, progress = () => {}) {
   const out = [];
@@ -718,7 +720,26 @@ $('testAgain').onclick = () => testShow('testStart');
 let quizSet = [], quizIdx = 0, quizScore = 0;
 const quizBody = $('quizBody');
 function results() { try { return JSON.parse(localStorage.getItem('spag-res-' + W.id) || '{}'); } catch (e) { return {}; } }
-function saveResults(patch) { try { localStorage.setItem('spag-res-' + W.id, JSON.stringify({ ...results(), ...patch })); } catch (e) {} }
+function saveResults(patch) { try { localStorage.setItem('spag-res-' + W.id, JSON.stringify({ ...results(), ...patch })); } catch (e) { storageWarn('answers'); } }
+async function migrateInks() { // one-off: move every handwriting record of every week out of localStorage into IndexedDB
+  const ks = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith('spag-ink-')) ks.push(k); } } catch (e) {}
+  for (const k of ks) { try { const arr = JSON.parse(localStorage.getItem(k) || '[]'); const id = 'ink-' + k.slice('spag-ink-'.length); if (!(await idb.get(id))) { if (!(await idb.set(id, arr))) continue; } localStorage.removeItem(k); } catch (e) {} }
+}
+migrateInks();
+function storageWarn(what) { // a save failed: say so loudly instead of losing work silently
+  let el = $('storeWarn'); if (!el) { el = document.createElement('div'); el.id = 'storeWarn'; el.className = 'card'; el.style.cssText = 'border-color:var(--bad);background:var(--bad-soft);position:sticky;top:8px;z-index:60'; document.querySelector('.wrap').prepend(el); }
+  el.innerHTML = `⚠️ <b>Could not save your ${esc(what)}!</b> The storage for this app on this iPad is full. Ask a grown-up to open <b>Report → Free up space</b>, then do this step again.`;
+  try { say('Oh no, I could not save that. Please ask a grown-up.', 1); } catch (e) {}
+}
+async function freeUpSpace() { // remove handwriting, sheet pages and photos of PAST weeks (results and the current week stay)
+  const cur = W.id, keep = k => new RegExp(`^(ink|sheet|photos)-${cur.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(-|$)`).test(k);
+  let n = 0;
+  for (const k of await idb.keys()) { if (typeof k === 'string' && /^(ink|sheet|photos)-/.test(k) && !keep(k)) { await idb.del(k); n++; } }
+  for (let i = localStorage.length - 1; i >= 0; i--) { const k = localStorage.key(i); if (k && k.startsWith('spag-ink-') && !k.startsWith('spag-ink-' + cur)) { localStorage.removeItem(k); n++; } }
+  const el = $('storeWarn'); if (el) el.remove();
+  return n;
+}
+function storageUsage() { let t = 0; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); t += (k.length + (localStorage.getItem(k) || '').length) * 2; } } catch (e) {} return t; }
 function quizStart() { quizSet = (W.quiz || []).slice(); quizIdx = 0; quizScore = 0; renderMC(); }
 function quizRender() {}
 function renderMC() { // multiple-choice questions from the sheet, all visible, in order
@@ -780,7 +801,12 @@ function makeInk(host, key, opts = {}) {
     wr.onclick = () => { const on = wr.getAttribute('aria-pressed') !== 'true'; wr.setAttribute('aria-pressed', on); wr.style.background = on ? 'var(--sun-soft)' : ''; wr.textContent = on ? '✅ Done writing' : '✏️ Write on this page'; tools.hidden = !on; pc.style.pointerEvents = on ? 'auto' : 'none'; pc.style.outline = on ? '3px solid var(--sun)' : ''; };
   }
   const cv = host.querySelector('canvas'), ctx = cv.getContext('2d');
-  let strokes = []; try { strokes = JSON.parse(localStorage.getItem('spag-ink-' + key) || '[]'); } catch (e) {}
+  let strokes = []; // handwriting lives in IndexedDB (localStorage is capped at ~5 MB on iPad and used to fill up silently after a few weeks)
+  (async () => {
+    let arr = await idb.get('ink-' + key);
+    if (!arr) { try { const ls = localStorage.getItem('spag-ink-' + key); if (ls) { arr = JSON.parse(ls); if (await idb.set('ink-' + key, arr)) localStorage.removeItem('spag-ink-' + key); } } catch (e) {} }
+    if (arr && arr.length) { strokes = strokes.length ? [...arr, ...strokes] : arr; draw(); }
+  })();
   let erasing = false, cur = null, lastPen = 0;
   const penB = host.querySelector('.pen'), erB = host.querySelector('.erase');
   let penColor = ''; try { penColor = localStorage.getItem('spag-pen') || ''; } catch (e) {}
@@ -810,7 +836,8 @@ function makeInk(host, key, opts = {}) {
     ctx.globalCompositeOperation = 'source-over';
     drawPrefill(ctx, opts, getComputedStyle(document.documentElement).getPropertyValue('--muted'));
   }
-  const save = () => { try { localStorage.setItem('spag-ink-' + key, JSON.stringify(strokes)); } catch (e) {} };
+  const compact = s => { if (!s.p) return s; const p = []; let lx = -1, ly = -1; for (const [x, y] of s.p) { const X = +x.toFixed(4), Y = +y.toFixed(4); if (Math.abs(X - lx) < 0.0015 && Math.abs(Y - ly) < 0.0015) continue; p.push([X, Y]); lx = X; ly = Y; } if (p.length === 1 && s.p.length > 1) p.push(p[0]); return { ...s, p }; };
+  const save = () => { strokes = strokes.map(compact); idb.set('ink-' + key, strokes).then(ok => { if (!ok) storageWarn('handwriting'); }); };
   const pos = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; };
   cv.addEventListener('pointerdown', e => {
     if (e.pointerType === 'pen') lastPen = Date.now(); else if (e.pointerType === 'touch' && Date.now() - lastPen < 3000) return; // palm rejection while the pencil is in use
@@ -1101,6 +1128,7 @@ function buildMathsPdf(name) {
   return { blob: doc.output('blob'), fname: `Maths ${W.title} ${dateStamp()}${name ? ' ' + pdfSafe(name) : ''}.pdf`, lines, subject: 'Maths' };
 }
 document.querySelector('.tab[data-tab="report"]').addEventListener('click', refreshRecorded);
+$('freeSpace').onclick = async () => { const n = await freeUpSpace(); $('storeLine').textContent = `Removed ${n} item${n === 1 ? '' : 's'} from past weeks.`; setTimeout(refreshRecorded, 1500); };
 $('childName').addEventListener('change', e => { try { localStorage.setItem('spag-name', e.target.value); } catch (err) {} });
 function missingSections(subj) { // sections with no work on this device at all, for the warning next to "Make the PDF"
   const r = results(), m = r.maths || {}, out = [];
@@ -1126,7 +1154,7 @@ function recordedSummary() {
   const empty = r.spellBest == null && !r.quizBest && !Object.keys(r.answers || {}).length && m.tt?.score == null && !Object.keys(m.sums || {}).length && !inkN && !phN && !pgN;
   return { text: 'Recorded in this app on this iPad: ' + parts.join(' · '), empty };
 }
-function refreshRecorded() { const el = $('recorded'); if (!el) return; const { text, empty } = recordedSummary(); el.innerHTML = esc(text) + (empty ? '\n\n⚠️ Nothing is recorded here yet. Results live in the copy of the app where the work was done: if you solved in Safari, make the PDF in Safari; if from the Home Screen icon, make it there. Also press Check after each answer so it is saved.' : ''); el.style.borderLeft = empty ? '4px solid var(--bad)' : ''; }
+function refreshRecorded() { const el = $('recorded'); if (!el) return; const sl = $('storeLine'); if (sl) { const kb = Math.round(storageUsage() / 1024); sl.textContent = `Settings storage used: ${kb} KB of ~5000 KB` + (kb > 4000 ? ' — nearly full!' : ''); sl.style.color = kb > 4000 ? 'var(--bad)' : ''; } const { text, empty } = recordedSummary(); el.innerHTML = esc(text) + (empty ? '\n\n⚠️ Nothing is recorded here yet. Results live in the copy of the app where the work was done: if you solved in Safari, make the PDF in Safari; if from the Home Screen icon, make it there. Also press Check after each answer so it is saved.' : ''); el.style.borderLeft = empty ? '4px solid var(--bad)' : ''; }
 
 document.querySelectorAll('[data-rep]').forEach(card => {
   const subj = card.dataset.rep, st = card.querySelector('.st'), snd = card.querySelector('.snd'), sv = card.querySelector('.sv'); let pdf = null;
