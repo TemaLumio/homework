@@ -958,11 +958,15 @@ function renderMaths() {
   });
   // --- problems
   const pl = $('probList'); pl.innerHTML = '';
+  { let nav = $('probNav'); if (!nav) { nav = document.createElement('div'); nav.id = 'probNav'; nav.className = 'chips'; nav.style.cssText = 'position:sticky;top:8px;z-index:5;background:var(--bg);padding:6px 0'; pl.parentNode.insertBefore(nav, pl); }
+    nav.innerHTML = ''; nav.hidden = (M.problems || []).length < 7;
+    (M.problems || []).forEach((pr, i) => { const b = document.createElement('button'); b.className = 'chip'; b.textContent = (/^(\d+)/.exec(pr.title) || [0, i + 1])[1]; b.title = pr.title; b.onclick = () => { const card = pl.children[i]; if (card) card.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; nav.appendChild(b); }); }
   (M.problems || []).forEach((pr, i) => {
     const key = W.id + '-prob' + i, saved = (mres().problems || {})[i] || {};
     const c = document.createElement('div'); c.className = 'card';
     c.innerHTML = `<div class="row between" style="align-items:flex-start"><div class="row"><span class="pic" style="font-size:1.8rem">${esc(pr.pic || '🧮')}</span><h3>${/^[\d★]/.test(pr.title) ? '' : (i + 1) + '. '}${esc(pr.title)}</h3></div><button class="ghost hear">🔊</button></div>
-      <p style="white-space:pre-line">${esc(pr.text)}</p><div class="ink"></div><div class="parts" style="display:grid;gap:10px"></div>`;
+      <p style="white-space:pre-line">${esc(pr.text)}</p>${pr.ink === false ? '<div><button class="ghost showink" style="padding:6px 12px;font-size:.9rem">✏️ Working box</button></div>' : ''}<div class="ink" ${pr.ink === false ? 'hidden' : ''}></div><div class="parts" style="display:grid;gap:10px"></div>`;
+    if (pr.ink === false) c.querySelector('.showink').onclick = e => { const h = c.querySelector('.ink'); h.hidden = !h.hidden; e.target.textContent = h.hidden ? '✏️ Working box' : '✏️ Hide working box'; };
     const nums = [...new Set((pr.text + ' ' + pr.parts.map(x => x.q).join(' ')).match(/\d[\d,]*\d|\d/g) || [])].map(n => n.replace(/,/g, ''));
     const ink = makeInk(c.querySelector('.ink'), key, { grid: true, cell: 80, stamps: [...nums, '+', '−', '×', '÷', '='] }); inks[key] = ink; c.querySelector('.ink-canvas').style.height = '480px';
     c.querySelector('.hear').onclick = () => say(pr.title + '. ' + pr.text + ' ' + pr.parts.map(p => p.q).join('. '), 0.88);

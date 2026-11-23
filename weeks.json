@@ -2361,7 +2361,8 @@
        "answer": 42,
        "hint": "7 × 3 first, then × 2."
       }
-     ]
+     ],
+     "ink": false
     },
     {
      "title": "2) Complete the number sequence.",
@@ -2384,7 +2385,8 @@
        "type": "number",
        "answer": 7
       }
-     ]
+     ],
+     "ink": false
     },
     {
      "title": "3) Use addition to check: 8,191 − 4,287 = 3,904.",
@@ -2481,7 +2483,8 @@
        ],
        "answer": "Yes"
       }
-     ]
+     ],
+     "ink": false
     },
     {
      "title": "6) 11 × 4 = 10 × ☐ + ☐ × 4",
@@ -2498,7 +2501,8 @@
        "type": "number",
        "answer": 1
       }
-     ]
+     ],
+     "ink": false
     },
     {
      "title": "7) Find the area of the shaded shape.",
@@ -2511,7 +2515,8 @@
        "answer": 10,
        "hint": "Count row by row: 3 + 4 + 3."
       }
-     ]
+     ],
+     "ink": false
     },
     {
      "title": "8) 3,000 + ☐ + 700 + 77 = 6,877",
@@ -2524,7 +2529,8 @@
        "answer": 3100,
        "hint": "6,877 − 3,000 − 700 − 77."
       }
-     ]
+     ],
+     "ink": false
     },
     {
      "title": "9) 25 × 10 = ☐",
@@ -2536,7 +2542,8 @@
        "type": "number",
        "answer": 250
       }
-     ]
+     ],
+     "ink": false
     },
     {
      "title": "10) Which calculations have a product of zero?",
@@ -2588,7 +2595,8 @@
        ],
        "answer": "Yes"
       }
-     ]
+     ],
+     "ink": false
     },
     {
      "title": "11) Find 1, 10, 100 and 1,000 more than 4,327.",
@@ -2615,7 +2623,8 @@
        "type": "number",
        "answer": 5327
       }
-     ]
+     ],
+     "ink": false
     },
     {
      "title": "12) A netball team has 7 players. How many players are in 4 teams?",
@@ -2627,7 +2636,8 @@
        "type": "number",
        "answer": 28
       }
-     ]
+     ],
+     "ink": false
     },
     {
      "title": "13) Find the product of 6 and 8.",
@@ -2639,7 +2649,8 @@
        "type": "number",
        "answer": 48
       }
-     ]
+     ],
+     "ink": false
     },
     {
      "title": "14) Use addition to check: 4,643 − 1,418 = 3,225.",
@@ -2725,7 +2736,8 @@
        "type": "number",
        "answer": 12
       }
-     ]
+     ],
+     "ink": false
     }
    ]
   }
