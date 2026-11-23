@@ -2035,5 +2035,699 @@
     }
    ]
   }
+ },
+ {
+  "id": "t1b-w4",
+  "title": "Term 1B · Week 4",
+  "order": 10,
+  "pattern": {
+   "title": "Words ending in -cian",
+   "tip": "The ending -cian also sounds like “shun”, but it is spelt c-i-a-n. It is used for people and their jobs (music → musician, magic → magician). Tap a word to hear it."
+  },
+  "words": [
+   "musician",
+   "politician",
+   "electrician",
+   "magician",
+   "mathematician",
+   "dietician",
+   "statistician",
+   "technician",
+   "clinician",
+   "beautician"
+  ],
+  "sentences": {
+   "musician": "The musician played the violin beautifully.",
+   "politician": "A politician makes speeches and laws.",
+   "electrician": "The electrician fixed the broken light switch.",
+   "magician": "The magician pulled a rabbit out of a hat.",
+   "mathematician": "A mathematician loves solving number puzzles.",
+   "dietician": "The dietician helped him plan healthy meals.",
+   "statistician": "A statistician works with lots of numbers and data.",
+   "technician": "The technician repaired the school computers.",
+   "clinician": "A clinician looks after patients in a clinic.",
+   "beautician": "The beautician painted her nails bright pink."
+  },
+  "reading": {
+   "title": "Wimbledon",
+   "passages": []
+  },
+  "sheetMap": {
+   "R": {
+    "text": [
+     2,
+     3
+    ],
+    "questions": [
+     4,
+     5
+    ]
+   },
+   "M": {
+    "tt": [
+     1
+    ],
+    "sums": [],
+    "problems": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "quiz": [
+   {
+    "q": "1. How many players currently participate in Wimbledon? Tick one.",
+    "a": [
+     "128",
+     "22",
+     "200",
+     "50"
+    ]
+   },
+   {
+    "q": "2. Match each name to the correct fact: The Duke of York…",
+    "a": [
+     "participated in the 1926 Wimbledon competition.",
+     "was Wimbledon’s royal patron for many years.",
+     "has been Wimbledon’s royal patron since 2016.",
+     "was president of the All England Lawn Tennis and Croquet Club."
+    ]
+   },
+   {
+    "q": "2. Match each name to the correct fact: Queen Elizabeth II…",
+    "a": [
+     "was Wimbledon’s royal patron for many years.",
+     "participated in the 1926 Wimbledon competition.",
+     "has been Wimbledon’s royal patron since 2016.",
+     "was president of the All England Lawn Tennis and Croquet Club."
+    ]
+   },
+   {
+    "q": "2. Match each name to the correct fact: HRH Catherine, Princess of Wales…",
+    "a": [
+     "has been Wimbledon’s royal patron since 2016.",
+     "participated in the 1926 Wimbledon competition.",
+     "was Wimbledon’s royal patron for many years.",
+     "was president of the All England Lawn Tennis and Croquet Club."
+    ]
+   },
+   {
+    "q": "2. Match each name to the correct fact: The Duke of Kent…",
+    "a": [
+     "was president of the All England Lawn Tennis and Croquet Club.",
+     "participated in the 1926 Wimbledon competition.",
+     "was Wimbledon’s royal patron for many years.",
+     "has been Wimbledon’s royal patron since 2016."
+    ]
+   },
+   {
+    "q": "3. What colour were the tennis balls at Wimbledon initially?",
+    "a": [
+     "white",
+     "yellow",
+     "green",
+     "orange"
+    ]
+   },
+   {
+    "q": "4. Look at the section called The Royal Family. Find and copy one word that means the same as ‘took part in’.",
+    "a": [
+     "participated",
+     "established",
+     "presented",
+     "awarded"
+    ]
+   },
+   {
+    "q": "5. Fill in the missing word: Surprisingly, BBGs must pass many tests and take part in a ______ training…",
+    "a": [
+     "challenging",
+     "short",
+     "special",
+     "difficult"
+    ]
+   },
+   {
+    "q": "5. Fill in the missing word: …training ______ to be selected for the job.",
+    "a": [
+     "programme",
+     "course",
+     "test",
+     "school"
+    ]
+   },
+   {
+    "q": "Bonus: In which year was Wimbledon established?",
+    "a": [
+     "1877",
+     "1884",
+     "1926",
+     "1968"
+    ]
+   },
+   {
+    "q": "Bonus: How long was the longest match, in 2010?",
+    "a": [
+     "11 hours and 5 minutes",
+     "5 hours and 11 minutes",
+     "9 hours",
+     "2 days"
+    ]
+   },
+   {
+    "q": "Bonus: What colour must players’ clothing mostly be?",
+    "a": [
+     "white",
+     "green",
+     "purple",
+     "yellow"
+    ]
+   }
+  ],
+  "open": [
+   {
+    "q": "6. Look at the section called The Royal Family. What do you think was the author’s intention when they used the phrase ‘strong ties’? Explain your answer.",
+    "starters": "I think the author used the phrase ‘strong ties’ to show that… For example,…",
+    "model": "I think the author used ‘strong ties’ to show that Wimbledon and the Royal Family have been closely connected for a very long time, like a strong knot that cannot easily be undone. The examples prove it: the Duke of York played in 1926, the Duke of Kent was president of the club and presented trophies, and Queen Elizabeth II and now Princess Catherine have been royal patrons."
+   },
+   {
+    "q": "7. Would you like to become a BBG? Explain your answer.",
+    "starters": "I would / would not like to become a BBG because…",
+    "model": "Any answer with a reason from the text is good. For example: I would like to become a BBG because I would get to be on the court at Wimbledon, close to famous players, and it would be exciting. Or: I would not like to, because BBGs have to kneel at the side of the court for hours and must pass many tests and a challenging training programme."
+   },
+   {
+    "q": "8. Summarise what you have learnt about Wimbledon in 25 words or fewer.",
+    "starters": "Wimbledon is…",
+    "model": "Wimbledon is the oldest tennis tournament, held in London every summer since 1877, with royal patrons, prize money, white clothing and famous yellow balls."
+   }
+  ],
+  "maths": {
+   "title": "Maths Group 8 · Term 1B Week 4",
+   "unit": "Revision: place value, rounding, the four operations",
+   "intro": "This week is revision: place value, rounding, addition, subtraction, multiplication and division. On Friday there is a mixed times-tables test (this time with the 13 times table too) — practise the 30 questions. Questions 1–19 are on pages 2–4.",
+   "timesTables": [
+    {
+     "q": "13 × 8",
+     "a": 104
+    },
+    {
+     "q": "91 ÷ 7",
+     "a": 13
+    },
+    {
+     "q": "☐ × 12 = 96",
+     "a": 8
+    },
+    {
+     "q": "6 × 11",
+     "a": 66
+    },
+    {
+     "q": "156 ÷ 12",
+     "a": 13
+    },
+    {
+     "q": "13 × ☐ = 117",
+     "a": 9
+    },
+    {
+     "q": "4 × 13",
+     "a": 52
+    },
+    {
+     "q": "99 ÷ 9",
+     "a": 11
+    },
+    {
+     "q": "144 ÷ 12",
+     "a": 12
+    },
+    {
+     "q": "7 × 8",
+     "a": 56
+    },
+    {
+     "q": "13 × ☐ = 169",
+     "a": 13
+    },
+    {
+     "q": "88 ÷ 11",
+     "a": 8
+    },
+    {
+     "q": "☐ × 6 = 78",
+     "a": 13
+    },
+    {
+     "q": "9 × 12",
+     "a": 108
+    },
+    {
+     "q": "130 ÷ 10",
+     "a": 13
+    },
+    {
+     "q": "5 × 13",
+     "a": 65
+    },
+    {
+     "q": "☐ ÷ 4 = 13",
+     "a": 52
+    },
+    {
+     "q": "11 × ☐ = 121",
+     "a": 11
+    },
+    {
+     "q": "72 ÷ 8",
+     "a": 9
+    },
+    {
+     "q": "3 × 13",
+     "a": 39
+    },
+    {
+     "q": "12 × ☐ = 144",
+     "a": 12
+    },
+    {
+     "q": "117 ÷ 9",
+     "a": 13
+    },
+    {
+     "q": "☐ × 7 = 91",
+     "a": 13
+    },
+    {
+     "q": "8 × 12",
+     "a": 96
+    },
+    {
+     "q": "169 ÷ 13",
+     "a": 13
+    },
+    {
+     "q": "6 × 9",
+     "a": 54
+    },
+    {
+     "q": "143 ÷ 11",
+     "a": 13
+    },
+    {
+     "q": "☐ ÷ 11 = 12",
+     "a": 132
+    },
+    {
+     "q": "10 × 12",
+     "a": 120
+    },
+    {
+     "q": "☐ × 9 = 117",
+     "a": 13
+    }
+   ],
+   "sums": [],
+   "problems": [
+    {
+     "title": "1) 7 × 3 × 2 = ☐",
+     "pic": "✖️",
+     "text": "Multiply the three numbers.",
+     "parts": [
+      {
+       "q": "7 × 3 × 2 =",
+       "type": "number",
+       "answer": 42,
+       "hint": "7 × 3 first, then × 2."
+      }
+     ]
+    },
+    {
+     "title": "2) Complete the number sequence.",
+     "pic": "🔢",
+     "text": "☐, 49, 42, 35, ☐, 21, 14, ☐, 0",
+     "parts": [
+      {
+       "q": "First box (before 49)",
+       "type": "number",
+       "answer": 56,
+       "hint": "The sequence goes down in 7s."
+      },
+      {
+       "q": "Second box (between 35 and 21)",
+       "type": "number",
+       "answer": 28
+      },
+      {
+       "q": "Third box (between 14 and 0)",
+       "type": "number",
+       "answer": 7
+      }
+     ]
+    },
+    {
+     "title": "3) Use addition to check: 8,191 − 4,287 = 3,904.",
+     "pic": "🔁",
+     "text": "Add the answer back to the number you took away. Show your working with the pencil.",
+     "parts": [
+      {
+       "q": "3,904 + 4,287 =",
+       "type": "number",
+       "answer": 8191
+      },
+      {
+       "q": "So is 8,191 − 4,287 = 3,904 correct?",
+       "type": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes"
+      }
+     ]
+    },
+    {
+     "title": "4) Partition 6,483.",
+     "pic": "🧱",
+     "text": "Split the number into thousands, hundreds, tens and ones. Type it like this: 6000 + 400 + 80 + 3",
+     "parts": [
+      {
+       "q": "6,483 =",
+       "type": "exact",
+       "answer": [
+        "6000+400+80+3",
+        "6,000+400+80+3"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "5) Which of these numbers are factors of 24?",
+     "pic": "🔍",
+     "text": "7, 2, 11, 12, 8, 24. A factor divides into 24 exactly, with nothing left over.",
+     "parts": [
+      {
+       "q": "Is 7 a factor of 24?",
+       "type": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No"
+      },
+      {
+       "q": "Is 2 a factor of 24?",
+       "type": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes"
+      },
+      {
+       "q": "Is 11 a factor of 24?",
+       "type": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No"
+      },
+      {
+       "q": "Is 12 a factor of 24?",
+       "type": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes"
+      },
+      {
+       "q": "Is 8 a factor of 24?",
+       "type": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes"
+      },
+      {
+       "q": "Is 24 a factor of 24?",
+       "type": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes"
+      }
+     ]
+    },
+    {
+     "title": "6) 11 × 4 = 10 × ☐ + ☐ × 4",
+     "pic": "🧩",
+     "text": "Split 11 into 10 and 1.",
+     "parts": [
+      {
+       "q": "First box: 10 × ☐",
+       "type": "number",
+       "answer": 4
+      },
+      {
+       "q": "Second box: ☐ × 4",
+       "type": "number",
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "title": "7) Find the area of the shaded shape.",
+     "pic": "🟦",
+     "text": "Count the shaded squares on the sheet page above.",
+     "parts": [
+      {
+       "q": "Area (in squares)",
+       "type": "number",
+       "answer": 10,
+       "hint": "Count row by row: 3 + 4 + 3."
+      }
+     ]
+    },
+    {
+     "title": "8) 3,000 + ☐ + 700 + 77 = 6,877",
+     "pic": "➕",
+     "text": "Find the missing number.",
+     "parts": [
+      {
+       "q": "The missing number is",
+       "type": "number",
+       "answer": 3100,
+       "hint": "6,877 − 3,000 − 700 − 77."
+      }
+     ]
+    },
+    {
+     "title": "9) 25 × 10 = ☐",
+     "pic": "✖️",
+     "text": "",
+     "parts": [
+      {
+       "q": "25 × 10 =",
+       "type": "number",
+       "answer": 250
+      }
+     ]
+    },
+    {
+     "title": "10) Which calculations have a product of zero?",
+     "pic": "0️⃣",
+     "text": "49 × 0, 23 × 1, 73 × 10, 6 × 0, 0 × 18",
+     "parts": [
+      {
+       "q": "49 × 0 — product of zero?",
+       "type": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes"
+      },
+      {
+       "q": "23 × 1 — product of zero?",
+       "type": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No"
+      },
+      {
+       "q": "73 × 10 — product of zero?",
+       "type": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No"
+      },
+      {
+       "q": "6 × 0 — product of zero?",
+       "type": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes"
+      },
+      {
+       "q": "0 × 18 — product of zero?",
+       "type": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes"
+      }
+     ]
+    },
+    {
+     "title": "11) Find 1, 10, 100 and 1,000 more than 4,327.",
+     "pic": "⬆️",
+     "text": "",
+     "parts": [
+      {
+       "q": "1 more than 4,327",
+       "type": "number",
+       "answer": 4328
+      },
+      {
+       "q": "10 more than 4,327",
+       "type": "number",
+       "answer": 4337
+      },
+      {
+       "q": "100 more than 4,327",
+       "type": "number",
+       "answer": 4427
+      },
+      {
+       "q": "1,000 more than 4,327",
+       "type": "number",
+       "answer": 5327
+      }
+     ]
+    },
+    {
+     "title": "12) A netball team has 7 players. How many players are in 4 teams?",
+     "pic": "🏐",
+     "text": "",
+     "parts": [
+      {
+       "q": "Players in 4 teams",
+       "type": "number",
+       "answer": 28
+      }
+     ]
+    },
+    {
+     "title": "13) Find the product of 6 and 8.",
+     "pic": "✖️",
+     "text": "Product means multiply.",
+     "parts": [
+      {
+       "q": "6 × 8 =",
+       "type": "number",
+       "answer": 48
+      }
+     ]
+    },
+    {
+     "title": "14) Use addition to check: 4,643 − 1,418 = 3,225.",
+     "pic": "🔁",
+     "text": "Show your working with the pencil.",
+     "parts": [
+      {
+       "q": "3,225 + 1,418 =",
+       "type": "number",
+       "answer": 4643
+      },
+      {
+       "q": "So is 4,643 − 1,418 = 3,225 correct?",
+       "type": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes"
+      }
+     ]
+    },
+    {
+     "title": "15) Calculate the difference between 1,392 and 5,394.",
+     "pic": "➖",
+     "text": "Difference means subtract the smaller from the larger.",
+     "parts": [
+      {
+       "q": "5,394 − 1,392 =",
+       "type": "number",
+       "answer": 4002
+      }
+     ]
+    },
+    {
+     "title": "16) A library has 2,748 fiction books and 1,685 non-fiction books.",
+     "pic": "📚",
+     "text": "How many books are there altogether?",
+     "parts": [
+      {
+       "q": "Books altogether",
+       "type": "number",
+       "answer": 4433
+      }
+     ]
+    },
+    {
+     "title": "17) A school raised €5,230 at a fair and spent €1,875 on equipment.",
+     "pic": "💶",
+     "text": "How much money is left? Check using addition.",
+     "parts": [
+      {
+       "q": "Money left (€)",
+       "type": "number",
+       "answer": 3355
+      },
+      {
+       "q": "Check: money left + 1,875 =",
+       "type": "number",
+       "answer": 5230
+      }
+     ]
+    },
+    {
+     "title": "18) There are 13 boxes of pencils with 12 pencils in each box.",
+     "pic": "✏️",
+     "text": "How many pencils are there altogether?",
+     "parts": [
+      {
+       "q": "Pencils altogether",
+       "type": "number",
+       "answer": 156
+      }
+     ]
+    },
+    {
+     "title": "19) A teacher shares 144 stickers equally among 12 pupils.",
+     "pic": "⭐",
+     "text": "How many stickers does each pupil receive?",
+     "parts": [
+      {
+       "q": "Stickers each",
+       "type": "number",
+       "answer": 12
+      }
+     ]
+    }
+   ]
+  }
  }
 ]
