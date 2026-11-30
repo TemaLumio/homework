@@ -2741,5 +2741,656 @@
     }
    ]
   }
+ },
+ {
+  "id": "t1b-w5",
+  "title": "Term 1B · Week 5",
+  "order": 11,
+  "pattern": {
+   "title": "Words with -ough",
+   "tip": "The letters -ough can make different sounds: “oh” (though, dough), “oo” (through), “or” (thought, bought, fought, ought) and “uff” is not in this list. Say each word and notice which sound it makes. Tap a word to hear it."
+  },
+  "words": [
+   "though",
+   "although",
+   "dough",
+   "through",
+   "breakthrough",
+   "thought",
+   "bought",
+   "brought",
+   "fought",
+   "ought"
+  ],
+  "sentences": {
+   "though": "It was cold, though the sun was shining.",
+   "although": "Although it rained, we still played outside.",
+   "dough": "We rolled the dough to make pizza.",
+   "through": "The train went through a long tunnel.",
+   "breakthrough": "The scientists made an important breakthrough.",
+   "thought": "I thought the film was brilliant.",
+   "bought": "She bought a new book at the shop.",
+   "brought": "He brought his guitar to school.",
+   "fought": "The knights fought bravely in the battle.",
+   "ought": "You ought to practise every day."
+  },
+  "reading": {
+   "title": "How to Play Guitar",
+   "passages": []
+  },
+  "sheetMap": {
+   "R": {
+    "text": [
+     2,
+     3,
+     4
+    ],
+    "questions": [
+     5
+    ]
+   },
+   "M": {
+    "tt": [
+     1
+    ],
+    "sums": [],
+    "problems": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  "quiz": [
+   {
+    "q": "Bonus: Which note do you play with your index finger on the 6th string, 1st fret?",
+    "a": [
+     "F",
+     "C",
+     "G",
+     "E"
+    ]
+   },
+   {
+    "q": "Bonus: Which string is the thinnest?",
+    "a": [
+     "the 1st string",
+     "the 6th string",
+     "the 3rd string",
+     "the 4th string"
+    ]
+   },
+   {
+    "q": "Bonus: What is another name for a power chord?",
+    "a": [
+     "a fifth chord",
+     "a third chord",
+     "a rock chord",
+     "a finger chord"
+    ]
+   }
+  ],
+  "open": [
+   {
+    "q": "1. What kind of music is a power chord used for?",
+    "starters": "A power chord is used for…",
+    "model": "A power chord is commonly used for rock music."
+   },
+   {
+    "q": "2. Why is a power chord good for that style of music?",
+    "starters": "It is good for rock music because…",
+    "model": "It is good for rock music because it has a crunchy, powerful sound."
+   },
+   {
+    "q": "3. How many notes is a power chord made up of?",
+    "starters": "A power chord is made up of…",
+    "model": "A power chord is made up of three notes."
+   },
+   {
+    "q": "4. What fingers do you need to use to play a power chord?",
+    "starters": "You need to use the…",
+    "model": "You need the index finger, the ring finger and the pinky (little finger)."
+   },
+   {
+    "q": "5. Why do you think it is important to practise playing the notes individually first?",
+    "starters": "I think it is important because…",
+    "model": "I think it is important so that you learn where each finger goes and get used to pressing the strings down hard, one at a time. Then, when you put them all together, each note will sound clear and you will not get string buzz."
+   },
+   {
+    "q": "6. Why might a power chord be good to learn for beginners?",
+    "starters": "A power chord is good for beginners because…",
+    "model": "A power chord is good for beginners because it is easy to play: it only uses three notes and three fingers, and the same shape can be moved around the fretboard to play any chord you like."
+   },
+   {
+    "q": "7. What do you think ‘strum’ means?",
+    "starters": "I think ‘strum’ means…",
+    "model": "I think ‘strum’ means to sweep or brush your fingers (or a pick) across the strings so that several strings sound at the same time."
+   },
+   {
+    "q": "8. Why do you think it is called a ‘power’ chord?",
+    "starters": "I think it is called a ‘power’ chord because…",
+    "model": "I think it is called a ‘power’ chord because of its crunchy, powerful sound, which is why it is used so much in rock music."
+   },
+   {
+    "q": "9. Who might find these instructions useful?",
+    "starters": "These instructions would be useful for…",
+    "model": "These instructions would be useful for beginners — for example someone who has just been given a guitar as a gift and has not yet plucked up the courage to pick it up, or anyone who wants to learn their first chord."
+   },
+   {
+    "q": "10. What could the writer have included to make these instructions even simpler?",
+    "starters": "The writer could have included…",
+    "model": "The writer could have included a labelled diagram of the fretboard with the frets and strings numbered, a picture of the whole chord shape from the player’s point of view, a video or sound clip of what the chord should sound like, or a glossary explaining words like fret, strum and octave."
+   }
+  ],
+  "maths": {
+   "title": "Maths Group 8 · Term 1B Week 5",
+   "unit": "Factor pairs · Multiplying by 10 and 100",
+   "intro": "This week: multiplication and division, with a closer look at multiplying and dividing by multiples of 10. On Friday there is a mixed times-tables test (with the 13 times table) — practise the 30 questions. Questions 1–10 are on pages 2–6.",
+   "timesTables": [
+    {
+     "q": "12 × 7",
+     "a": 84
+    },
+    {
+     "q": "104 ÷ 8",
+     "a": 13
+    },
+    {
+     "q": "☐ × 13 = 65",
+     "a": 5
+    },
+    {
+     "q": "9 × 11",
+     "a": 99
+    },
+    {
+     "q": "132 ÷ 12",
+     "a": 11
+    },
+    {
+     "q": "13 × ☐ = 78",
+     "a": 6
+    },
+    {
+     "q": "7 × 9",
+     "a": 63
+    },
+    {
+     "q": "121 ÷ 11",
+     "a": 11
+    },
+    {
+     "q": "☐ × 8 = 88",
+     "a": 11
+    },
+    {
+     "q": "6 × 12",
+     "a": 72
+    },
+    {
+     "q": "169 ÷ 13",
+     "a": 13
+    },
+    {
+     "q": "☐ × 7 = 84",
+     "a": 12
+    },
+    {
+     "q": "4 × 13",
+     "a": 52
+    },
+    {
+     "q": "96 ÷ 12",
+     "a": 8
+    },
+    {
+     "q": "11 × ☐ = 99",
+     "a": 9
+    },
+    {
+     "q": "8 × 8",
+     "a": 64
+    },
+    {
+     "q": "156 ÷ 13",
+     "a": 12
+    },
+    {
+     "q": "☐ × 9 = 108",
+     "a": 12
+    },
+    {
+     "q": "12 × 11",
+     "a": 132
+    },
+    {
+     "q": "84 ÷ 7",
+     "a": 12
+    },
+    {
+     "q": "13 × ☐ = 143",
+     "a": 11
+    },
+    {
+     "q": "5 × 12",
+     "a": 60
+    },
+    {
+     "q": "110 ÷ 11",
+     "a": 10
+    },
+    {
+     "q": "☐ × 6 = 72",
+     "a": 12
+    },
+    {
+     "q": "3 × 13",
+     "a": 39
+    },
+    {
+     "q": "144 ÷ 12",
+     "a": 12
+    },
+    {
+     "q": "11 × 8",
+     "a": 88
+    },
+    {
+     "q": "☐ × 4 = 52",
+     "a": 13
+    },
+    {
+     "q": "91 ÷ 13",
+     "a": 7
+    },
+    {
+     "q": "☐ × 10 = 120",
+     "a": 12
+    }
+   ],
+   "sums": [],
+   "problems": [
+    {
+     "title": "1) Alex is using arrays to find the factor pairs of 18.",
+     "pic": "🔴",
+     "ink": false,
+     "text": "a) What calculation is represented in each array? Type each one like this: 1 x 18",
+     "parts": [
+      {
+       "q": "Red array (one row of 18 counters): ☐ × ☐ = 18",
+       "type": "exact",
+       "answer": [
+        "1×18",
+        "1x18",
+        "18×1",
+        "18x1"
+       ]
+      },
+      {
+       "q": "Blue array (2 rows of 9): ☐ × ☐ = 18",
+       "type": "exact",
+       "answer": [
+        "2×9",
+        "2x9",
+        "9×2",
+        "9x2"
+       ]
+      },
+      {
+       "q": "Yellow array (3 rows of 6): ☐ × ☐ = 18",
+       "type": "exact",
+       "answer": [
+        "3×6",
+        "3x6",
+        "6×3",
+        "6x3"
+       ]
+      },
+      {
+       "q": "Explain why there are no other arrays that can be made using 18 counters.",
+       "type": "text",
+       "model": "18 can only be split into equal rows of 1, 2, 3, 6, 9 or 18. Rows of 4, 5, 7 or 8 do not work because 18 is not in those times tables — there would be counters left over. Arrays like 6 × 3 or 9 × 2 are the same as 3 × 6 and 2 × 9, just turned round."
+      },
+      {
+       "q": "b) 18 has ☐ factor pairs.",
+       "type": "number",
+       "answer": 3
+      },
+      {
+       "q": "b) 18 has ☐ factors altogether.",
+       "type": "number",
+       "answer": 6
+      },
+      {
+       "q": "c) List all the factors of 18, smallest first (like 1, 2, 3 …)",
+       "type": "exact",
+       "answer": [
+        "1,2,3,6,9,18"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "2) Use the counters to work out the multiplications.",
+     "pic": "🟥",
+     "text": "a) Two arrays of 8 × 3.  b) Two arrays of 6 × 4. Type a product of three numbers like this: 8 x 3 x 2",
+     "parts": [
+      {
+       "q": "a) 8 × 3 =",
+       "type": "number",
+       "answer": 24
+      },
+      {
+       "q": "a) The two arrays together make",
+       "type": "number",
+       "answer": 48
+      },
+      {
+       "q": "a) 8 × 6 = ☐ × ☐ × ☐",
+       "type": "exact",
+       "answer": [
+        "8×3×2",
+        "8x3x2",
+        "8×2×3",
+        "8x2x3"
+       ]
+      },
+      {
+       "q": "a) so 8 × 6 =",
+       "type": "number",
+       "answer": 48
+      },
+      {
+       "q": "b) 6 × 4 =",
+       "type": "number",
+       "answer": 24
+      },
+      {
+       "q": "b) The two arrays together make",
+       "type": "number",
+       "answer": 48
+      },
+      {
+       "q": "b) 8 × 6 = ☐ × ☐ × ☐",
+       "type": "exact",
+       "answer": [
+        "6×4×2",
+        "6x4x2",
+        "4×6×2",
+        "4x6x2",
+        "2×6×4",
+        "2x6x4",
+        "2×4×6",
+        "2x4x6",
+        "6×2×4",
+        "6x2x4",
+        "4×2×6",
+        "4x2x6"
+       ]
+      },
+      {
+       "q": "b) so 8 × 6 =",
+       "type": "number",
+       "answer": 48
+      },
+      {
+       "q": "Which method do you prefer? Why?",
+       "type": "text",
+       "model": "Any answer with a reason. For example: I prefer a) because 8 × 3 = 24 is a times-table fact I know well, so doubling it to 48 is quick. Or: I prefer b) because 6 × 4 = 24 is easy and the two arrays look the same."
+      }
+     ]
+    },
+    {
+     "title": "3) Use counters to complete the multiplications.",
+     "pic": "🟠",
+     "text": "Split one of the numbers into a factor pair. Type a product of three numbers like this: 4 x 3 x 2",
+     "parts": [
+      {
+       "q": "a) 4 × 6 = ☐ × ☐ × ☐",
+       "type": "exact",
+       "answer": [
+        "4×3×2",
+        "4x3x2",
+        "4×2×3",
+        "4x2x3",
+        "2×2×6",
+        "2x2x6",
+        "2×6×2",
+        "2x6x2",
+        "6×2×2",
+        "6x2x2",
+        "3×2×4",
+        "3x2x4",
+        "2×3×4",
+        "2x3x4"
+       ]
+      },
+      {
+       "q": "a) = ",
+       "type": "number",
+       "answer": 24
+      },
+      {
+       "q": "b) 7 × 9 = ☐ × ☐ × ☐",
+       "type": "exact",
+       "answer": [
+        "7×3×3",
+        "7x3x3",
+        "3×3×7",
+        "3x3x7",
+        "3×7×3",
+        "3x7x3"
+       ]
+      },
+      {
+       "q": "b) = ",
+       "type": "number",
+       "answer": 63
+      }
+     ]
+    },
+    {
+     "title": "4) Match the pictures to the multiplications. Complete the multiplications.",
+     "pic": "🖍️",
+     "ink": false,
+     "text": "Pictures: 6 boxes of 100 crayons; 9 jars of 100 sweets; 12 bags of 100 balloons.",
+     "parts": [
+      {
+       "q": "9 × 100 matches…",
+       "type": "choice",
+       "options": [
+        "crayon boxes",
+        "jars",
+        "bags"
+       ],
+       "answer": "jars"
+      },
+      {
+       "q": "9 × 100 =",
+       "type": "number",
+       "answer": 900
+      },
+      {
+       "q": "6 × 100 matches…",
+       "type": "choice",
+       "options": [
+        "crayon boxes",
+        "jars",
+        "bags"
+       ],
+       "answer": "crayon boxes"
+      },
+      {
+       "q": "6 × 100 =",
+       "type": "number",
+       "answer": 600
+      },
+      {
+       "q": "12 × 100 matches…",
+       "type": "choice",
+       "options": [
+        "crayon boxes",
+        "jars",
+        "bags"
+       ],
+       "answer": "bags"
+      },
+      {
+       "q": "12 × 100 =",
+       "type": "number",
+       "answer": 1200
+      }
+     ]
+    },
+    {
+     "title": "5) Work out the multiplications.",
+     "pic": "🔟",
+     "ink": false,
+     "text": "",
+     "parts": [
+      {
+       "q": "a) 5 × 1 =",
+       "type": "number",
+       "answer": 5
+      },
+      {
+       "q": "a) 5 × 10 =",
+       "type": "number",
+       "answer": 50
+      },
+      {
+       "q": "a) 50 × 10 =",
+       "type": "number",
+       "answer": 500
+      },
+      {
+       "q": "a) 5 × 100 =",
+       "type": "number",
+       "answer": 500
+      },
+      {
+       "q": "b) 1 × 1 =",
+       "type": "number",
+       "answer": 1
+      },
+      {
+       "q": "b) 1 × 10 =",
+       "type": "number",
+       "answer": 10
+      },
+      {
+       "q": "b) 10 × 10 =",
+       "type": "number",
+       "answer": 100
+      },
+      {
+       "q": "b) 1 × 100 =",
+       "type": "number",
+       "answer": 100
+      },
+      {
+       "q": "What do you notice?",
+       "type": "text",
+       "model": "Multiplying by 10 makes the number 10 times bigger — the digits move one place to the left and a zero fills the ones. Multiplying by 100 is the same as multiplying by 10 twice: 5 × 100 = 50 × 10 = 500, and 1 × 100 = 10 × 10 = 100."
+      }
+     ]
+    },
+    {
+     "title": "6) A box of crayons contains 15 crayons.",
+     "pic": "📦",
+     "text": "How many crayons are there in 8 boxes?",
+     "parts": [
+      {
+       "q": "Crayons in 8 boxes",
+       "type": "number",
+       "answer": 120,
+       "hint": "15 × 8 — try 10 × 8 + 5 × 8, or 15 × 2 × 4."
+      }
+     ]
+    },
+    {
+     "title": "7) Tiny is working out 18 × 7.",
+     "pic": "🐢",
+     "text": "Tiny wrote: 18 × 7 = 10 × 8 × 7 = 10 × 56 = 560.",
+     "parts": [
+      {
+       "q": "a) What mistake has Tiny made?",
+       "type": "text",
+       "model": "Tiny split 18 into 10 × 8, but 10 × 8 = 80, not 18. 18 is 10 + 8 (an addition), not a factor pair. A factor pair of 18 would be 2 × 9, 3 × 6 or 1 × 18."
+      },
+      {
+       "q": "b) Use a factor pair to work out 18 × 7",
+       "type": "number",
+       "answer": 126,
+       "hint": "18 = 2 × 9, so 18 × 7 = 2 × 9 × 7 = 2 × 63."
+      }
+     ]
+    },
+    {
+     "title": "8) Mo uses a factor pair to work out a multiplication: 6 × 2 × 3",
+     "pic": "🧮",
+     "ink": false,
+     "text": "Write the two different multiplications that Mo could have been working out. Type like this: 12 x 3",
+     "parts": [
+      {
+       "q": "First multiplication ☐ × ☐",
+       "type": "exact",
+       "answer": [
+        "12×3",
+        "12x3",
+        "3×12",
+        "3x12",
+        "6×6",
+        "6x6"
+       ],
+       "hint": "Multiply two of the three numbers together first."
+      },
+      {
+       "q": "Second multiplication ☐ × ☐ (a different one)",
+       "type": "exact",
+       "answer": [
+        "12×3",
+        "12x3",
+        "3×12",
+        "3x12",
+        "6×6",
+        "6x6"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "9) Class 4B is having a sports day.",
+     "pic": "🏃",
+     "text": "There are 36 children in the class. The children need to be in equal groups.\nWhat group sizes are possible?",
+     "parts": [
+      {
+       "q": "Possible group sizes, smallest first (like 1, 2, 3 …)",
+       "type": "exact",
+       "answer": [
+        "1,2,3,4,6,9,12,18,36",
+        "2,3,4,6,9,12,18"
+       ],
+       "hint": "These are the factors of 36."
+      }
+     ]
+    },
+    {
+     "title": "10) Rosie is investigating factor pairs.",
+     "pic": "🔍",
+     "text": "6 is a perfect number because when you add its factors together, apart from itself, they equal 6 (1 + 2 + 3 = 6).\nWhat is the next perfect number after 6?",
+     "parts": [
+      {
+       "q": "The next perfect number is",
+       "type": "number",
+       "answer": 28,
+       "hint": "Try numbers between 20 and 30. Add up all the factors except the number itself."
+      }
+     ]
+    }
+   ]
+  }
  }
 ]

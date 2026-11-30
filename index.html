@@ -1016,7 +1016,7 @@ function renderMaths() {
       } else if (pt.type === 'exact') {
         d.innerHTML = `<div class="row"><span style="flex:1 1 200px"><b>${esc(pt.q)}</b>${pt.hint ? `<br><span class="muted" style="font-size:.9rem">${esc(pt.hint)}</span>` : ''}</span><input class="num ${sv.ok ? 'ok' : sv.ok === false ? 'bad' : ''}" style="width:180px" value="${esc(sv.ans ?? '')}" id="${key}-${j}"><button class="big chk">Check</button></div><p class="verdict v"></p>`;
         const inp = d.querySelector('input'), v = d.querySelector('.v');
-        const normE = x => String(x).toLowerCase().replace(/\s+/g, '').replace(/,/g, '');
+        const normE = x => String(x).toLowerCase().replace(/\s+/g, '').replace(/,/g, '').replace(/[×*]/g, 'x').replace(/[÷:]/g, '/');
         d.querySelector('.chk').onclick = () => {
           const accepted = [].concat(pt.answer).map(normE); const ok = accepted.includes(normE(inp.value));
           inp.className = 'num ' + (ok ? 'ok' : 'bad'); v.textContent = ok ? '✓ Correct!' : 'Not quite. Try again.'; v.className = 'verdict v ' + (ok ? 'ok' : 'bad'); say(ok ? 'Correct!' : 'Not quite, try again.', 1);
@@ -1085,7 +1085,8 @@ function buildSpagPdf(name) {
   const sheetQ = (W.quiz || []).map((q, i) => ({ q, i })).filter(x => !/^bonus:/i.test(x.q.q));
   const lastQ = Math.max(0, ...[...(W.quiz || []), ...(W.open || [])].map(x => +((/^\s*(\d+)/.exec(x.q) || [0, 0])[1])));
   const qa = r.quizAnswers || {}; const answered = sheetQ.filter(x => qa[x.i]); const qok = answered.filter(x => qa[x.i].ok).length;
-  const lines = [`Spelling test (${W.words.length} words): ${r.spellBest != null ? r.spellBest + ' / ' + W.words.length : phS ? 'done on paper (photo attached)' : 'not taken yet'}${r.spellBest != null && phS ? ' + practice on paper (photo attached)' : ''}`, `Reading questions ${lastQ ? '1–' + lastQ : ''}: ${answered.length ? qok + ' / ' + sheetQ.length + ' correct' : 'not answered yet'}`];
+  const writtenN = (W.open || []).filter((t, i) => ((r.answers || {})[i] || '').trim() || inks[W.id + '-' + i]?.hasInk()).length;
+  const lines = [`Spelling test (${W.words.length} words): ${r.spellBest != null ? r.spellBest + ' / ' + W.words.length : phS ? 'done on paper (photo attached)' : 'not taken yet'}${r.spellBest != null && phS ? ' + practice on paper (photo attached)' : ''}`, `Reading questions ${lastQ ? '1–' + lastQ : ''}: ${[answered.length ? qok + ' / ' + sheetQ.length + ' multiple-choice correct' : '', writtenN ? writtenN + ' / ' + (W.open || []).length + ' written answers given' : ''].filter(Boolean).join(', ') || 'not answered yet'}`];
   if (phR) { const k = lines.findIndex(l => l.startsWith('Reading questions')); const inApp = answered.length || Object.keys(r.answers || {}).length || (W.open || []).some((t, i) => inks[W.id + '-' + i]?.hasInk()); lines[k] = inApp ? lines[k] + ` + done on paper (${lbR})` : `Reading questions ${lastQ ? '1–' + lastQ : ''}: done on paper (${lbR})`; }
   h(`SPAG homework — ${W.title}`, 18, true); h(`${name ? name + ' · ' : ''}${new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}`, 11); gap(2);
   h('Results', 13, true); lines.forEach(l => h('• ' + l));
